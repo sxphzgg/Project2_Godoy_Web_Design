@@ -265,6 +265,21 @@
       margin: 0;
     }
 
+    .footer-email {
+      margin-top: 8px;
+    }
+
+    .footer-advice {
+      margin: 8px 0;
+      font-size: 1.35rem;
+    }
+
+    .footer-email a,
+    .site-footer a {
+      color: white;
+      font-weight: bold;
+    }
+
     @media (max-width: 800px) {
       .timer-grid {
         grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -309,7 +324,7 @@
 
 <body>
   <header class="site-header">
-    <a class="site-name" href="index.html">Five Years Together</a>
+    <a class="site-name" href="index.html">Happy Five Years, Pookie!</a>
 
     <nav class="main-nav" aria-label="Main navigation">
       <a href="index.html">Home</a>
@@ -329,19 +344,19 @@
       >
 
       <div class="hero-content">
-        <p class="hero-date">December 3, 2021 — December 3, 2026</p>
+        <p class="hero-date">December 3, 2021 – December 3, 2026</p>
         <h1 id="hero-title">Happy Five Years</h1>
         <p class="hero-description">
           Five years, told in little things.
         </p>
         <a class="hero-button" href="gallery.html">
-          View Our Memories as a gallery!
+          View our memories in the gallery!
         </a>
       </div>
     </section>
 
     <section class="video-section" aria-labelledby="video-title">
-      <h2 id="video-title">A beautiful Forgotten moment caught on a old Digi Cam</h2>
+      <h2 id="video-title">A beautiful moment captured on an old digital camera</h2>
 
       <div class="video-frame">
         <video controls playsinline preload="metadata">
@@ -387,7 +402,7 @@
     <section class="relationship-timer" aria-labelledby="timer-title">
       <h2 id="timer-title">Our Time Together</h2>
       <p class="timer-intro">
-        Counting from December 3, 2021 at 3:20 p.m.
+        Counting from December 3, 2021, at 3:20 p.m.
       </p>
 
       <div class="timer-grid" aria-label="Time together">
@@ -426,10 +441,17 @@
 
   <footer class="site-footer">
     <p>Made with love to celebrate five years together.</p>
+    <p class="footer-advice">
+      Need relationship advice? Email me at
+      <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=sgodoy0131@gmail.com"
+         target="_blank" rel="noopener noreferrer">
+        sgodoy0131@gmail.com
+      </a>
+    </p>
   </footer>
 
   <script>
-    // Count from December 3, 2021 at 3:20 p.m. Pacific time
+    // Count from December 3, 2021, at 3:20 p.m. Pacific time
     const relationshipStart = new Date("2021-12-03T15:20:00-08:00");
 
     function updateRelationshipTimer() {
